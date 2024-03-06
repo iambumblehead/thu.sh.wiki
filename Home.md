@@ -1,6 +1,6 @@
 ## Use render-thumb-for.sh with vifm
 
-<div align="left"><img src="./test/render-for-vifm.gif" alt="vifm" height="240px"></div>
+<div align="left"><img src="https://raw.githubusercontent.com/iambumblehead/render-thumb-for.sh/smoke-test-release/test/render-for-vifm.gif" alt="vifm" height="400px"></div>
 
 First, download and extract the latest `render-thumb-for.sh` to vifm's xdg _~/.config/vifm/scripts/_. A one-liner command can be used as below. This command downloads the latest `render-thumb-for.sh` and places it inside the scripts folder,
 ``` bash
