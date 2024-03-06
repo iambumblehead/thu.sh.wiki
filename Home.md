@@ -15,7 +15,7 @@ curl -sl \
 ```
 
 
-Then update vifmrc to use `render-thumb-for.sh` changing width and height multipliers `30` and `64` below to suite your terminal and layout. Remove file extensions used by this fileviewer from all other fileviewer directives.
+Then update vifmrc to use `render-thumb-for.sh` changing width and height multipliers `29` and `64` below to suite your terminal and layout. Remove file extensions used by this fileviewer from all other fileviewer directives.
 
 
 _~/.config/vifm/vifmrc_
@@ -26,5 +26,5 @@ fileviewer {*.bmp,*.jpg,*.jpeg,*.png,*.gif,*.xpm,*.svg,*.pdf,*.epub,
            \*.wmv,*.dat,*.3gp,*.ogv,*.mkv,*.mpg,*.mpeg,*.vob,
            \*.fl[icv],*.m2v,*.mov,*.webm,*.ts,*.mts,*.m4v,*.r[am],
            \*.qt,*.divx,*.as[fx],*.unknown_video},
-         \ render-thumb-for.sh %c %pw %ph 30 64 %pd
+         \ render-thumb-for.sh %c %pw %ph 29 64 %pd
 ```
