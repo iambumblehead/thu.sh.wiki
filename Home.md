@@ -1,4 +1,4 @@
-## Use render-thumb-for.sh with vifm
+## with vifm
 
 <div align="left"><img src="https://raw.githubusercontent.com/iambumblehead/render-thumb-for.sh/smoke-test-release/test/render-for-vifm.gif" alt="vifm" height="400px"></div>
 
@@ -27,4 +27,16 @@ fileviewer {*.bmp,*.jpg,*.jpeg,*.png,*.gif,*.xpm,*.svg,*.pdf,*.epub,
            \*.fl[icv],*.m2v,*.mov,*.webm,*.ts,*.mts,*.m4v,*.r[am],
            \*.qt,*.divx,*.as[fx],*.unknown_video},
          \ render-thumb-for.sh %c %pw %ph 29 64 %pd
+```
+
+## with xterm
+
+`xterm` may be usable, but is not well supported because no contributors are using xterm. Values below should be added to your `~/.Xresources` file before the session is started or restarted,
+
+_~/.Xresources_
+```
+xterm*maxStringParse: 10000000
+xterm*maxGraphicSize: 10000x10000
+xterm*decTerminalID: vt340
+xterm*numColorRegisters: 256
 ```
