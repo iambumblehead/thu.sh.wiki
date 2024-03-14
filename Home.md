@@ -2,7 +2,7 @@
 
 <div align="left"><img src="https://raw.githubusercontent.com/iambumblehead/render-thumb-for.sh/main/test/render-for-vifm.gif" alt="vifm" height="400px"></div>
 
-First, download and extract the latest `render-thumb-for.sh` to vifm's xdg _~/.config/vifm/scripts/_. A one-liner command can be used as below. This command downloads the latest `render-thumb-for.sh` and places it inside the scripts folder,
+First, download and extract `render-thumb-for.sh` to vifm's xdg _~/.config/vifm/scripts/_. This one-liner can be used,
 ``` bash
 curl -sl \
   https://api.github.com/repos/iambumblehead/render-thumb-for.sh/releases/latest \
