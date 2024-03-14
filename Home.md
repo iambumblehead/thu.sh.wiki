@@ -2,7 +2,7 @@
 
 <div align="left"><img src="https://raw.githubusercontent.com/iambumblehead/render-thumb-for.sh/main/test/render-for-vifm.gif" alt="vifm" height="400px"></div>
 
-First, download and extract `render-thumb-for.sh` to vifm's xdg _~/.config/vifm/scripts/_. Use one-liner below,
+Download and extract `render-thumb-for.sh` to vifm's xdg _~/.config/vifm/scripts/_ using one-liner below,
 ``` bash
 curl -sl \
   https://api.github.com/repos/iambumblehead/render-thumb-for.sh/releases/latest \
@@ -15,7 +15,7 @@ curl -sl \
   && rm -rf render-thumb-for render-thumb-for.tar.gz
 ```
 
-Then update vifmrc to use `render-thumb-for.sh` changing width and height multipliers `29` and `64` below to suite your terminal and layout. Remove file extensions used by this fileviewer from all other fileviewer directives. _**If the product from the multipliers is too wide or tall,** scaled images with "wide" or "tall" proportions may leave artifacts at the edge of vifm's view area._
+Update vifmrc to use `render-thumb-for.sh` changing width and height multipliers `29` and `64` below to suite your terminal and layout. Remove file extensions used by this fileviewer from all other fileviewer directives. _**If the product from the multipliers is too wide or tall,** scaled images with "wide" or "tall" proportions may leave artifacts at the edge of vifm's view area._
 
 
 _~/.config/vifm/vifmrc_
