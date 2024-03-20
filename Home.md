@@ -1,21 +1,21 @@
 ## with vifm
 
-<div align="left"><img src="https://raw.githubusercontent.com/iambumblehead/render-thumb-for.sh/main/test/render-for-vifm.gif" alt="vifm" height="400px"></div>
+<div align="left"><img src="https://raw.githubusercontent.com/iambumblehead/thu.sh/main/test/render-for-vifm.gif" alt="vifm" height="400px"></div>
 
-Download and extract `render-thumb-for.sh` to vifm's xdg _~/.config/vifm/scripts/_ using one-liner below,
+Download and extract `thu.sh` to vifm's xdg _~/.config/vifm/scripts/_ using one-liner below,
 ``` bash
 curl -sl \
-  https://api.github.com/repos/iambumblehead/render-thumb-for.sh/releases/latest \
+  https://api.github.com/repos/iambumblehead/thu.sh/releases/latest \
   | grep "tarball_url" \
   | cut -d\" -f4 \
-  | xargs curl -L -o render-thumb-for.tar.gz \
-  && tar -xf render-thumb-for.tar.gz --one-top-level \
-  && cp render-thumb-for/*/render-thumb-for.sh ~/.config/vifm/scripts/ \
-  && sleep 2; chmod +x ~/.config/vifm/scripts/render-thumb-for.sh \
-  && rm -rf render-thumb-for render-thumb-for.tar.gz
+  | xargs curl -L -o thu.tar.gz \
+  && tar -xf thu.tar.gz --one-top-level \
+  && cp thu/*/thu.sh ~/.config/vifm/scripts/ \
+  && sleep 2; chmod +x ~/.config/vifm/scripts/thu.sh \
+  && rm -rf thu thu.tar.gz
 ```
 
-Update vifmrc to use `render-thumb-for.sh` changing zoom factor integer below, if needed for your terminal. Remove file extensions used by this fileviewer from all other fileviewer directives.
+Update vifmrc to use `thu.sh` changing zoom factor integer below, if needed for your terminal. Remove file extensions used by this fileviewer from all other fileviewer directives.
 
 _~/.config/vifm/vifmrc_
 ```bash
@@ -25,12 +25,12 @@ fileviewer {*.bmp,*.jpg,*.jpeg,*.png,*.gif,*.xpm,*.svg,*.pdf,*.epub,
            \*.wmv,*.dat,*.3gp,*.ogv,*.mkv,*.mpg,*.mpeg,*.vob,
            \*.fl[icv],*.m2v,*.mov,*.webm,*.ts,*.mts,*.m4v,*.r[am],
            \*.qt,*.divx,*.as[fx],*.unknown_video},
-         \ render-thumb-for.sh -nc -z 1 %c %pw %ph %pd %pu %N
+         \ thu.sh -nc -z 1 %c %pw %ph %pd %pu %N
 ```
 
 ## with xterm
 
-`xterm` may be usable, but is not well supported because no contributors are using xterm. Values below should be added to your `~/.Xresources` file before the session is started or restarted,
+Values below should be added to your `~/.Xresources` file before the session is started or restarted,
 
 _~/.Xresources_
 ```
