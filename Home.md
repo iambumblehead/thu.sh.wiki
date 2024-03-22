@@ -57,7 +57,7 @@ curl -sl \
 
 Update `vifmrc` to use `thu.sh` by including the `let` and `fileviewer` expressions below. Only this fileviewer should include the extensions it contains --remove other fileviewer expressions or matching extensions anywhere else in the `vifmrc` file,
 _~/.config/vifm/vifmrc_
-```lua
+```vim
 " generates state session string with esc queried values,
 " for example, cell pixel width and height and maximum supported image size
 let $SESS = system('thu.sh -j')
