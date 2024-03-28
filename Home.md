@@ -56,6 +56,7 @@ curl -sl \
 ```
 
 Update `vifmrc` to use `thu.sh` by including the `let` and `fileviewer` expressions below. Only this fileviewer should include the extensions it contains --remove other fileviewer expressions or matching extensions anywhere else in the `vifmrc` file,
+
 _~/.config/vifm/vifmrc_
 ```vim
 " generates state session string with esc queried values,
@@ -72,5 +73,33 @@ fileviewer {*.bmp,*.jpg,*.jpeg,*.png,*.gif,*.xpm,*.svg,*.pdf,*.epub,
            \*.wmv,*.dat,*.3gp,*.ogv,*.mkv,*.mpg,*.mpeg,*.vob,
            \*.fl[icv],*.m2v,*.mov,*.webm,*.ts,*.mts,*.m4v,*.r[am],
            \*.qt,*.divx,*.as[fx],*.unknown_video},
-        \ thu.sh -ck %c %pw %ph %pd
+        \ thu.sh -ck %c %px %py %pw %ph %pd
 ```
+
+## filemanager, vifm+kitty
+
+kitty needs a special vifm configuration that includes the "%N" macro option. Use this in your `vifmrc` file,
+
+_~/.config/vifm/vifmrc_
+```vim
+" generates state session string with esc queried values,
+" for example, cell pixel width and height and maximum supported image size
+let $SESS = system('thu.sh -j')
+
+" thu.sh is called with -ck
+" '-c' tells thu.sh to process %pw and %ph as cell units
+" '-k' tells thu.sh to use the state state session string from the '-j' call above
+fileviewer {*.bmp,*.jpg,*.jpeg,*.png,*.gif,*.xpm,*.svg,*.pdf,*.epub,
+           \*.ttf,*.otf,*.woff,*.wav,*.mp3,*.flac,*.m4a,*.wma,*.ape,
+           \*.ac3,*.og[agx],*.spx,*.opus,*.aac,*.mpga,*.avi,*.mp4,
+           \*.wmv,*.dat,*.3gp,*.ogv,*.mkv,*.mpg,*.mpeg,*.vob,
+           \*.fl[icv],*.m2v,*.mov,*.webm,*.ts,*.mts,*.m4v,*.r[am],
+           \*.qt,*.divx,*.as[fx],*.unknown_video},
+        \ thu.sh -ck %c %px %py %pw %ph %pd %N
+        \ %pc
+        \ thu.sh -w %N
+```
+
+related,
+ * discussion at kitty, https://github.com/kovidgoyal/kitty/discussions/7275
+ * discussion at vifm, https://github.com/vifm/vifm/issues/731#issuecomment-1445124018
