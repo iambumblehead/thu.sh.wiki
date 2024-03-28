@@ -49,8 +49,9 @@ curl -sl \
   | grep "tarball_url" \
   | cut -d\" -f4 \
   | xargs curl -L -o thu.tar.gz \
-  && tar -xf thu.tar.gz --one-top-level \
-  && cp thu/*/thu.sh ~/.config/vifm/scripts/ \
+  && tar -xf thu.tar.gz \
+  && mv iambumblehead-thu.sh* thu \
+  && cp thu/thu.sh ~/.config/vifm/scripts/ \
   && sleep 2; chmod +x ~/.config/vifm/scripts/thu.sh \
   && rm -rf thu thu.tar.gz
 ```
