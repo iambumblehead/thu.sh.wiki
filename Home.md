@@ -68,7 +68,7 @@ let $SESS = system('thu.sh -j')
 " '-c' tells thu.sh to process %pw and %ph as cell units
 " '-k' tells thu.sh to use the state state session string from the '-j' call above
 " '-z 3' include this with foot terminal emulator on scaled desktop
-fileviewer {*.bmp,*.jpg,*.jpeg,*.png,*.gif,*.xpm,*.svg,*.pdf,*.epub,
+fileviewer {*.bmp,*.jpg,*.jpeg,*.png,*.webp,*.gif,*.xpm,*.svg,*.pdf,*.epub,
            \*.ttf,*.otf,*.woff,*.wav,*.mp3,*.flac,*.m4a,*.wma,*.ape,
            \*.ac3,*.og[agx],*.spx,*.opus,*.aac,*.mpga,*.avi,*.mp4,
            \*.wmv,*.dat,*.3gp,*.ogv,*.mkv,*.mpg,*.mpeg,*.vob,
